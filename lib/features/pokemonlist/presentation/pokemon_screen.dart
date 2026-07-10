@@ -1,17 +1,18 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_curs/widgets/cards/pokemon_card.dart';
 
 import '../domain/pokemon_model.dart';
 import 'pokemon_screen_controller.dart';
 
-class PokemonScreen extends StatefulWidget {
+class PokemonScreen extends ConsumerStatefulWidget {
   const PokemonScreen({super.key});
 
   @override
-  State<PokemonScreen> createState() => _PokemonScreenState();
+  ConsumerState<PokemonScreen> createState() => _PokemonScreenState();
 }
 
-class _PokemonScreenState extends State<PokemonScreen> {
+class _PokemonScreenState extends ConsumerState<PokemonScreen> {
   final PokemonScreenController controller = PokemonScreenController();
   late Future<Pokemon>? pokemon;
 
