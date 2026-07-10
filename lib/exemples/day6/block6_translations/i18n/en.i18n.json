@@ -1,7 +1,7 @@
 {
   "appBarTitle": "Translations · Slang",
   "welcome": "Welcome to the Flutter course!",
-  "greeting(name)": "Hello, ${name}!",
+  "greeting(name,lastname)": "Hello, ${name} ${lastname}!",
   "itemsCount(n)": {
     "zero": "No items",
     "one": "1 item",

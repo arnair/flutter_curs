@@ -41,7 +41,7 @@ class TranslationsEn extends Translations with BaseTranslations<AppLocale, Trans
 	// Translations
 	@override String get appBarTitle => 'Translations · Slang';
 	@override String get welcome => 'Welcome to the Flutter course!';
-	@override String greeting({required Object name}) => 'Hello, ${name}!';
+	@override String greeting({required Object name, required Object lastname}) => 'Hello, ${name} ${lastname}!';
 	@override String itemsCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('en'))(n,
 		zero: 'No items',
 		one: '1 item',
@@ -59,7 +59,7 @@ extension on TranslationsEn {
 		return switch (path) {
 			'appBarTitle' => 'Translations · Slang',
 			'welcome' => 'Welcome to the Flutter course!',
-			'greeting' => ({required Object name}) => 'Hello, ${name}!',
+			'greeting' => ({required Object name, required Object lastname}) => 'Hello, ${name} ${lastname}!',
 			'itemsCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('en'))(n, zero: 'No items', one: '1 item', other: '${n} items', ), 
 			_ => null,
 		};

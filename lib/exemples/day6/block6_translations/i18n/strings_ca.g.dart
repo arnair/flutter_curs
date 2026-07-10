@@ -47,8 +47,8 @@ class Translations with BaseTranslations<AppLocale, Translations> {
 	/// ca: 'Benvingut/da al curs de Flutter!'
 	String get welcome => 'Benvingut/da al curs de Flutter!';
 
-	/// ca: 'Hola, ${name}!'
-	String greeting({required Object name}) => 'Hola, ${name}!';
+	/// ca: 'Hola, ${name} ${lastname}!'
+	String greeting({required Object name, required Object lastname}) => 'Hola, ${name} ${lastname}!';
 
 	/// ca: '(zero) {No hi ha elements} (one) {Hi ha 1 element} (other) {Hi ha ${n} elements}'
 	String itemsCount({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ca'))(n,
@@ -68,7 +68,7 @@ extension on Translations {
 		return switch (path) {
 			'appBarTitle' => 'Traduccions · Slang',
 			'welcome' => 'Benvingut/da al curs de Flutter!',
-			'greeting' => ({required Object name}) => 'Hola, ${name}!',
+			'greeting' => ({required Object name, required Object lastname}) => 'Hola, ${name} ${lastname}!',
 			'itemsCount' => ({required num n}) => (_root.$meta.cardinalResolver ?? PluralResolvers.cardinal('ca'))(n, zero: 'No hi ha elements', one: 'Hi ha 1 element', other: 'Hi ha ${n} elements', ), 
 			_ => null,
 		};

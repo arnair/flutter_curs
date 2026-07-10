@@ -77,7 +77,7 @@ class _TranslationsBody extends StatelessWidget {
                     const SizedBox(height: 8),
                     Text(l10n.welcome),
                     const SizedBox(height: 8),
-                    Text(l10n.itemsCount(3)),
+                    Text(l10n.itemsCount(4)),
                   ],
                 ),
               ),

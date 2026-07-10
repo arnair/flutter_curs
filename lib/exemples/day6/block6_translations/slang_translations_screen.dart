@@ -56,7 +56,10 @@ class _TranslationsBody extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(t.greeting(name: 'Arnau'), style: titleStyle),
+                    Text(
+                      t.greeting(name: 'Arnau', lastname: 'Eras'),
+                      style: titleStyle,
+                    ),
                     const SizedBox(height: 8),
                     Text(t.welcome),
                     const SizedBox(height: 8),

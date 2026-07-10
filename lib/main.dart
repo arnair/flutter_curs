@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_curs/exemples/day6/day6_hub_screen.dart';
 import 'package:flutter_curs/features/home/presentation/home_screen.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 void main() {
-  runApp(const PokedexApp());
+  runApp(const ProviderScope(child: PokedexApp()));
 }
 
 class PokedexApp extends StatelessWidget {
@@ -11,6 +12,6 @@ class PokedexApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: HomeScreen());
+    return MaterialApp(home: Day6HubScreen());
   }
 }
